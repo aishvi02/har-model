@@ -1,0 +1,56 @@
+device: cuda
+classes (7): ['jogging', 'lying_down', 'running', 'sitting', 'stairs', 'standing', 'walking']
+domains (6): ['hhar', 'mhealth', 'pamap2', 'realworld', 'wisdm', 'wristppg']
+Loading preprocessed clean6 ME data ...
+windows: train=48364 val=9688 test=8069
+feature dim: 288, domain-adversarial: True
+[BioPM] dropped pretraining-only keys (26): ['decoder_cnn.decode_cnn.0.weight', 'decoder_cnn.decode_cnn.1.bias', 'decoder_cnn.decode_cnn.1.num_batches_tracked', 'decoder_cnn.decode_cnn.1.running_mean', 'decoder_cnn.decode_cnn.1.running_var', 'decoder_cnn.decode_cnn.1.weight']...
+Loaded pretrained BioPM encoder from D:\har project(RAEH)\bio_pm_model\checkpoints\biopm_50mr.pt
+class counts (train): {'jogging': 5105, 'lying_down': 3299, 'running': 4052, 'sitting': 8444, 'stairs': 8545, 'standing': 8671, 'walking': 10248}
+domain counts (train): {'hhar': 12938, 'mhealth': 1638, 'pamap2': 5618, 'realworld': 6641, 'wisdm': 19847, 'wristppg': 1682}
+epoch 1/30 | train loss 2.1938 (cls 0.9133, dom 1.2805) | val acc 0.649 | val macro-F1 0.628 | val domain-acc 0.506 (chance=0.167) | lambda 0.165  [encoder frozen]
+  -> saved new best (val macro-F1 0.628)
+epoch 2/30 | train loss 1.8242 (cls 0.7467, dom 1.0775) | val acc 0.596 | val macro-F1 0.547 | val domain-acc 0.531 (chance=0.167) | lambda 0.321  [encoder frozen]
+epoch 3/30 | train loss 1.9921 (cls 0.7528, dom 1.2393) | val acc 0.605 | val macro-F1 0.609 | val domain-acc 0.416 (chance=0.167) | lambda 0.462  [encoder frozen]
+epoch 4/30 | train loss 1.9416 (cls 0.7348, dom 1.2068) | val acc 0.602 | val macro-F1 0.602 | val domain-acc 0.479 (chance=0.167) | lambda 0.583  [encoder frozen]
+-- epoch 5: unfreezing encoder (discriminative LR) --
+epoch 5/30 | train loss 2.1068 (cls 0.7876, dom 1.3192) | val acc 0.663 | val macro-F1 0.646 | val domain-acc 0.422 (chance=0.167) | lambda 0.682
+  -> saved new best (val macro-F1 0.646)
+epoch 6/30 | train loss 2.2097 (cls 0.7909, dom 1.4188) | val acc 0.611 | val macro-F1 0.604 | val domain-acc 0.348 (chance=0.167) | lambda 0.762
+epoch 7/30 | train loss 2.1351 (cls 0.7486, dom 1.3864) | val acc 0.625 | val macro-F1 0.563 | val domain-acc 0.387 (chance=0.167) | lambda 0.823
+epoch 8/30 | train loss 2.0482 (cls 0.7108, dom 1.3374) | val acc 0.613 | val macro-F1 0.558 | val domain-acc 0.357 (chance=0.167) | lambda 0.870
+epoch 9/30 | train loss 1.9792 (cls 0.6830, dom 1.2962) | val acc 0.680 | val macro-F1 0.640 | val domain-acc 0.382 (chance=0.167) | lambda 0.905
+epoch 10/30 | train loss 2.0238 (cls 0.6930, dom 1.3308) | val acc 0.664 | val macro-F1 0.630 | val domain-acc 0.374 (chance=0.167) | lambda 0.931
+epoch 11/30 | train loss 1.9546 (cls 0.6635, dom 1.2912) | val acc 0.615 | val macro-F1 0.556 | val domain-acc 0.439 (chance=0.167) | lambda 0.950
+epoch 12/30 | train loss 1.9869 (cls 0.6763, dom 1.3106) | val acc 0.651 | val macro-F1 0.642 | val domain-acc 0.415 (chance=0.167) | lambda 0.964
+epoch 13/30 | train loss 1.9137 (cls 0.6477, dom 1.2660) | val acc 0.623 | val macro-F1 0.564 | val domain-acc 0.505 (chance=0.167) | lambda 0.974
+Early stopping (no val improvement for 8 epochs)
+
+Loading best checkpoint (val macro-F1 0.646) for final test evaluation
+
+TEST accuracy: 0.726 | TEST macro-F1: 0.722
+TEST domain-classification accuracy: 0.457 (chance level = 0.167; lower = more domain-invariant representation)
+              precision    recall  f1-score   support
+
+     jogging       0.73      0.80      0.76      1030
+  lying_down       0.70      0.86      0.77       652
+     running       0.60      0.58      0.59       821
+     sitting       0.81      0.72      0.76      1186
+      stairs       0.62      0.63      0.63      1295
+    standing       0.80      0.85      0.82      1422
+     walking       0.76      0.67      0.71      1663
+
+    accuracy                           0.73      8069
+   macro avg       0.72      0.73      0.72      8069
+weighted avg       0.73      0.73      0.72      8069
+
+Confusion matrix (rows=true, cols=pred):
+[[ 827    0  193    0    6    0    4]
+ [   0  562    0   39    4   47    0]
+ [ 288    5  479    0   10   20   19]
+ [   0  172    4  848   20  135    7]
+ [  19    6   42   20  822   82  304]
+ [   0   50    2  126   25 1206   13]
+ [   0    5   82   10  429   24 1113]]
+Saved confusion matrix plot -> D:\har project(RAEH)\bio_pm_model\output\confusion_matrix_clean6_dann.png
+Best model saved -> D:\har project(RAEH)\bio_pm_model\output\bio_pm_har_model_clean6_dann.pt

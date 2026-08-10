@@ -1,0 +1,20 @@
+{
+  "label_names": [
+    "jogging",
+    "lying_down",
+    "running",
+    "sitting",
+    "stairs",
+    "standing",
+    "walking"
+  ],
+  "label_to_id": {
+    "jogging": 0,
+    "lying_down": 1,
+    "running": 2,
+    "sitting": 3,
+    "stairs": 4,
+    "standing": 5,
+    "walking": 6
+  }
+}

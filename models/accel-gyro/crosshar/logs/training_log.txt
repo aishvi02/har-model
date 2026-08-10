@@ -1,0 +1,63 @@
+cuda:0 (1 GPUs)
+device: cuda:0, domain-adversarial: False
+classes (7): ['jogging', 'lying_down', 'running', 'sitting', 'stairs', 'standing', 'walking']
+windows: train=48364 val=9688 test=8069
+Loaded pretrained encoder from D:\har project(RAEH)\crosshar_model\saved\model_masked.pt
+class counts (train): {'jogging': 5105, 'lying_down': 3299, 'running': 4052, 'sitting': 8444, 'stairs': 8545, 'standing': 8671, 'walking': 10248}
+epoch 1/40 | loss 1.0399 (cls 1.0399) | val acc 0.624 | val macro-F1 0.617
+  -> saved new best (val macro-F1 0.617)
+epoch 2/40 | loss 0.7085 (cls 0.7085) | val acc 0.638 | val macro-F1 0.622
+  -> saved new best (val macro-F1 0.622)
+epoch 3/40 | loss 0.6002 (cls 0.6002) | val acc 0.647 | val macro-F1 0.631
+  -> saved new best (val macro-F1 0.631)
+epoch 4/40 | loss 0.5380 (cls 0.5380) | val acc 0.674 | val macro-F1 0.650
+  -> saved new best (val macro-F1 0.650)
+epoch 5/40 | loss 0.4934 (cls 0.4934) | val acc 0.693 | val macro-F1 0.667
+  -> saved new best (val macro-F1 0.667)
+epoch 6/40 | loss 0.4591 (cls 0.4591) | val acc 0.702 | val macro-F1 0.684
+  -> saved new best (val macro-F1 0.684)
+epoch 7/40 | loss 0.4335 (cls 0.4335) | val acc 0.696 | val macro-F1 0.676
+epoch 8/40 | loss 0.4072 (cls 0.4072) | val acc 0.681 | val macro-F1 0.659
+epoch 9/40 | loss 0.3828 (cls 0.3828) | val acc 0.705 | val macro-F1 0.696
+  -> saved new best (val macro-F1 0.696)
+epoch 10/40 | loss 0.3609 (cls 0.3609) | val acc 0.701 | val macro-F1 0.687
+epoch 11/40 | loss 0.3472 (cls 0.3472) | val acc 0.713 | val macro-F1 0.697
+  -> saved new best (val macro-F1 0.697)
+epoch 12/40 | loss 0.3272 (cls 0.3272) | val acc 0.695 | val macro-F1 0.683
+epoch 13/40 | loss 0.3078 (cls 0.3078) | val acc 0.707 | val macro-F1 0.681
+epoch 14/40 | loss 0.2923 (cls 0.2923) | val acc 0.689 | val macro-F1 0.662
+epoch 15/40 | loss 0.2793 (cls 0.2793) | val acc 0.693 | val macro-F1 0.674
+epoch 16/40 | loss 0.2650 (cls 0.2650) | val acc 0.697 | val macro-F1 0.690
+epoch 17/40 | loss 0.2547 (cls 0.2547) | val acc 0.697 | val macro-F1 0.677
+epoch 18/40 | loss 0.2456 (cls 0.2456) | val acc 0.705 | val macro-F1 0.693
+epoch 19/40 | loss 0.2284 (cls 0.2284) | val acc 0.699 | val macro-F1 0.675
+epoch 20/40 | loss 0.2150 (cls 0.2150) | val acc 0.696 | val macro-F1 0.672
+epoch 21/40 | loss 0.2075 (cls 0.2075) | val acc 0.677 | val macro-F1 0.669
+Early stopping (no val improvement for 10 epochs)
+
+Loading best checkpoint (val macro-F1 0.697) for final test evaluation
+
+TEST accuracy: 0.703 | TEST macro-F1: 0.700
+              precision    recall  f1-score   support
+
+     jogging       0.86      0.85      0.85      1030
+  lying_down       0.59      0.72      0.65       652
+     running       0.65      0.69      0.67       821
+     sitting       0.67      0.71      0.69      1186
+      stairs       0.66      0.63      0.64      1295
+    standing       0.75      0.60      0.66      1422
+     walking       0.72      0.77      0.74      1663
+
+    accuracy                           0.70      8069
+   macro avg       0.70      0.71      0.70      8069
+weighted avg       0.71      0.70      0.70      8069
+
+Confusion matrix (rows=true, cols=pred):
+[[ 871    0  131    0   26    1    1]
+ [   0  467   20   64    7   94    0]
+ [ 102    4  564    4   27    9  111]
+ [   1  211   34  838    9   86    7]
+ [  29    4   37   10  812   47  356]
+ [   3  108   54  325   58  847   27]
+ [   7    0   24    6  298   52 1276]]
+Best model saved -> D:\har project(RAEH)\crosshar_model\output_clean6\crosshar_clean6_nodann.pt

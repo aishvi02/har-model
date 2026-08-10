@@ -1,0 +1,478 @@
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+
+Loading parquet: D:\har project(RAEH)\cnn+se+lstm model\dataset_6_50hz_proper.parquet
+  Raw rows: 5,003,552  |  columns: ['dataset', 'subject_id', 'unified_label', 'accel_x', 'accel_y', 'accel_z', 'sample_rate_hz']
+  Label distribution:
+    sitting        : 867,555
+    standing       : 892,487
+    walking        : 1,059,392
+    jogging        : 545,114
+    running        : 411,755
+    lying_down     : 346,751
+    stairs         : 880,498
+
+Applying bandpass filter …
+Creating sliding windows (bandpass) …
+  Windows: (80279, 125, 3)
+Applying lowpass (gravity) filter …
+Creating sliding windows (gravity) …
+  Windows: (80279, 125, 3)
+Combined (6 ch): (80279, 125, 6)
+
+Step 1: per-subject normalisation
+  93 subjects normalised individually
+
+Step 2: magnitude channel
+  (80279, 125, 7)
+
+Step 3: directional features
+  (80279, 125, 13)
+
+Step 4: domain channel
+  (80279, 125, 14)
+
+Step 5: subject-stratified split
+  Before aug → Train: 54412 | Val: 14859 | Test: 11008
+
+Step 6: balancing training set (target 8000/class, 4000 for lying_down/running, dataset-stratified)
+  sitting        :   9076 →   8000  (target=8000)  [mhealth:388, pamap2:701, wisdm:5689, hhar:2298]
+  standing       :   9469 →   8000  (target=8000)  [mhealth:386, pamap2:785, wisdm:5917, hhar:2380, realworld:1]
+  walking        :  11628 →   8000  (target=8000)  [mhealth:388, pamap2:1003, wisdm:5689, hhar:3026, wristppg:1522]
+  jogging        :   5931 →   8000  (+2069 aug, target=8000) [mhealth:385, wisdm:5546]
+  running        :   4854 →   4000  (target=4000)  [mhealth:389, pamap2:355, realworld:3151, wristppg:959]
+  lying_down     :   3706 →   4000  (+294 aug, target=4000) [mhealth:385, pamap2:774, realworld:2547]
+  stairs         :   9748 →   8000  (target=8000)  [mhealth:387, pamap2:871, hhar:5931, realworld:2559]
+
+Final shapes:
+  X_train: (48000, 125, 14)
+  X_val  : (14859, 125, 14)
+  X_test : (11008, 125, 14)
+  Channels: 14
+
+Building model — input shape (125, 14)
+HARCNN_SE_LSTM(
+  (block1): ConvSEBlock(
+    (net): Sequential(
+      (0): Conv1d(14, 64, kernel_size=(5,), stride=(1,), padding=(2,))
+      (1): BatchNorm1d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (2): ReLU()
+      (3): Conv1d(64, 64, kernel_size=(5,), stride=(1,), padding=(2,))
+      (4): BatchNorm1d(64, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (5): ReLU()
+    )
+    (se): SEBlock(
+      (pool): AdaptiveAvgPool1d(output_size=1)
+      (fc): Sequential(
+        (0): Linear(in_features=64, out_features=8, bias=True)
+        (1): ReLU()
+        (2): Linear(in_features=8, out_features=64, bias=True)
+        (3): Sigmoid()
+      )
+    )
+    (pool): MaxPool1d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+    (dropout): Dropout(p=0.3, inplace=False)
+  )
+  (block2): ConvSEBlock(
+    (net): Sequential(
+      (0): Conv1d(64, 96, kernel_size=(3,), stride=(1,), padding=(1,))
+      (1): BatchNorm1d(96, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (2): ReLU()
+      (3): Conv1d(96, 96, kernel_size=(3,), stride=(1,), padding=(1,))
+      (4): BatchNorm1d(96, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (5): ReLU()
+    )
+    (se): SEBlock(
+      (pool): AdaptiveAvgPool1d(output_size=1)
+      (fc): Sequential(
+        (0): Linear(in_features=96, out_features=12, bias=True)
+        (1): ReLU()
+        (2): Linear(in_features=12, out_features=96, bias=True)
+        (3): Sigmoid()
+      )
+    )
+    (pool): MaxPool1d(kernel_size=2, stride=2, padding=0, dilation=1, ceil_mode=False)
+    (dropout): Dropout(p=0.3, inplace=False)
+  )
+  (block3): ConvSEBlockNoPool(
+    (conv): Sequential(
+      (0): Conv1d(96, 128, kernel_size=(3,), stride=(1,), padding=(1,))
+      (1): BatchNorm1d(128, eps=1e-05, momentum=0.1, affine=True, track_running_stats=True)
+      (2): ReLU()
+    )
+    (se): SEBlock(
+      (pool): AdaptiveAvgPool1d(output_size=1)
+      (fc): Sequential(
+        (0): Linear(in_features=128, out_features=16, bias=True)
+        (1): ReLU()
+        (2): Linear(in_features=16, out_features=128, bias=True)
+        (3): Sigmoid()
+      )
+    )
+    (dropout): Dropout(p=0.3, inplace=False)
+  )
+  (lstm1): LSTM(128, 96, batch_first=True)
+  (lstm2): LSTM(96, 64, batch_first=True)
+  (head): Sequential(
+    (0): Linear(in_features=64, out_features=64, bias=True)
+    (1): ReLU()
+    (2): Dropout(p=0.5, inplace=False)
+    (3): Linear(in_features=64, out_features=7, bias=True)
+  )
+)
+Trainable parameters: 249,867
+
+============================================================
+Training
+============================================================
+X_train NaN: False, Inf: False
+X_val   NaN: False,   Inf: False
+X_train min: -17.2223, max: 21.5156
+y_train unique: [0 1 2 3 4 5 6]
+Epoch   1/80  train_loss=1.1126  train_acc=0.7226  val_loss=1.0186  val_acc=0.7502
+Epoch   2/80  train_loss=0.8869  train_acc=0.8280  val_loss=0.9203  val_acc=0.7802
+Epoch   3/80  train_loss=0.8197  train_acc=0.8623  val_loss=0.9079  val_acc=0.7828
+Epoch   4/80  train_loss=0.7780  train_acc=0.8828  val_loss=0.9486  val_acc=0.7869
+Epoch   5/80  train_loss=0.7573  train_acc=0.8917  val_loss=0.9693  val_acc=0.7973
+Epoch   6/80  train_loss=0.7301  train_acc=0.9035  val_loss=1.0082  val_acc=0.7721
+Epoch   7/80  train_loss=0.7218  train_acc=0.9066  val_loss=0.9434  val_acc=0.7736
+Epoch   8/80  train_loss=0.7077  train_acc=0.9129  val_loss=1.0443  val_acc=0.7593
+Epoch   9/80  train_loss=0.6936  train_acc=0.9198  val_loss=1.0625  val_acc=0.7601
+Epoch  10/80  train_loss=0.6912  train_acc=0.9196  val_loss=0.9808  val_acc=0.7799
+Epoch  11/80  train_loss=0.6801  train_acc=0.9245  val_loss=1.0204  val_acc=0.7774
+Epoch  12/80  train_loss=0.6784  train_acc=0.9255  val_loss=1.0069  val_acc=0.7814
+Epoch  13/80  train_loss=0.6485  train_acc=0.9393  val_loss=1.0090  val_acc=0.7771
+Epoch  14/80  train_loss=0.6378  train_acc=0.9440  val_loss=0.9808  val_acc=0.7957
+Epoch  15/80  train_loss=0.6384  train_acc=0.9431  val_loss=1.0142  val_acc=0.7795
+Epoch  16/80  train_loss=0.6326  train_acc=0.9464  val_loss=1.0226  val_acc=0.7835
+Epoch  17/80  train_loss=0.6328  train_acc=0.9472  val_loss=0.9951  val_acc=0.7906
+Epoch  18/80  train_loss=0.6290  train_acc=0.9479  val_loss=1.0340  val_acc=0.7946
+Early stopping triggered at epoch 18.
+
+Checkpoint saved → D:\har project(RAEH)\cnn+se+lstm model\har_output_v6\har_model.pt
+Saved training curves → D:\har project(RAEH)\cnn+se+lstm model\har_output_v6\training_curves.png
+
+============================================================
+Test-set evaluation
+============================================================
+Test accuracy : 0.8700
+Test loss     : 0.8091
+
+Classification report:
+              precision    recall  f1-score   support
+
+     sitting      0.866     0.829     0.847      2195
+    standing      0.797     0.872     0.833      2061
+     walking      0.925     0.791     0.853      2110
+     jogging      0.936     0.988     0.961      1609
+     running      0.949     0.959     0.954       758
+  lying_down      0.893     0.954     0.923       956
+      stairs      0.780     0.805     0.793      1319
+
+    accuracy                          0.870     11008
+   macro avg      0.878     0.886     0.880     11008
+weighted avg      0.872     0.870     0.870     11008
+
+Saved confusion matrix → D:\har project(RAEH)\cnn+se+lstm model\har_output_v6\confusion_matrix.png
+
+Biggest confusions (>5 % of true class misclassified as another):
+  sitting         → standing        : 10.7%
+  walking         → stairs          : 10.5%
+  standing        → sitting         : 8.9%
+  walking         → standing        : 7.2%

@@ -1,0 +1,58 @@
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+label_names: ['sitting', 'standing', 'walking', 'jogging', 'running', 'lying_down', 'stairs']  n_channels: 14
+Subject  1: n_windows= 676  accuracy=76.5%
+Subject  2: n_windows= 676  accuracy=80.8%
+Subject  3: n_windows= 676  accuracy=70.6%
+Subject  4: n_windows= 676  accuracy=73.4%
+Subject  5: n_windows= 676  accuracy=73.4%
+Subject  6: n_windows= 676  accuracy=74.6%
+Subject  7: n_windows= 676  accuracy=45.9%
+Subject  8: n_windows= 676  accuracy=55.5%
+Subject  9: n_windows= 676  accuracy=50.6%
+Subject 10: n_windows= 676  accuracy=53.6%
+Subject 11: n_windows= 676  accuracy=65.5%
+Subject 12: n_windows= 676  accuracy=74.1%
+Subject 13: n_windows= 676  accuracy=83.3%
+Subject 14: n_windows= 676  accuracy=55.0%
+Subject 15: n_windows= 676  accuracy=48.4%
+Subject 16: n_windows= 676  accuracy=79.9%
+Subject 17: n_windows= 676  accuracy=53.8%
+Subject 18: n_windows= 676  accuracy=59.0%
+Subject 19: n_windows= 676  accuracy=75.7%
+Subject 20: n_windows= 676  accuracy=65.5%
+Subject 21: n_windows= 676  accuracy=71.4%
+Subject 22: n_windows= 676  accuracy=54.4%
+Subject 23: n_windows= 676  accuracy=62.3%
+Subject 24: n_windows= 676  accuracy=23.7%
+
+============================================================
+OVERALL accuracy across 24 subjects: 63.6%  (n=16224 windows)
+
+Per true-class accuracy:
+  standing  : 0.0%  (n=2280)
+  walking   : 90.0%  (n=6984)
+  running   : 58.0%  (n=6960)
+
+Classification report:
+              precision    recall  f1-score   support
+
+  lying_down       0.00      0.00      0.00         0
+     running       0.98      0.58      0.73      6960
+      stairs       0.00      0.00      0.00         0
+    standing       0.00      0.00      0.00      2280
+     walking       0.67      0.90      0.77      6984
+
+    accuracy                           0.64     16224
+   macro avg       0.33      0.30      0.30     16224
+weighted avg       0.71      0.64      0.64     16224
+
+
+Confusion matrix (rows=true, cols=predicted):
+pred      lying_down  running  stairs  standing  walking
+true                                                    
+standing        1319       17      16         0      928
+walking          387       86     227         0     6284
+running           19     4037     762         0     2142
+
+Saved -> D:\har project(RAEH)\scratch_gyro_acc_ppg\per_subject_accuracy.png, confusion_matrix.png, confusion_matrix.csv

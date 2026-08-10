@@ -1,0 +1,66 @@
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Device: cuda
+
+======================================================================
+ACCEL.CSV (single real recording, sitting/walking/stairs)
+======================================================================
+
+[clean6 (DANN)] overall accuracy (sitting/walking/stairs): 50.5% (n=186)
+  sitting   : 53.8%  (n=80)
+  walking   : 54.5%  (n=66)
+  stairs    : 37.5%  (n=40)
+
+[clean6 (no-DANN)] overall accuracy (sitting/walking/stairs): 32.8% (n=186)
+  sitting   : 7.5%  (n=80)
+  walking   : 33.3%  (n=66)
+  stairs    : 82.5%  (n=40)
+
+======================================================================
+SCRATCH_GYRO_ACC_PPG (24 subjects, standing/walking/running)
+======================================================================
+
+[clean6 (DANN)] OVERALL accuracy across 24 subjects: 30.8% (n=13416)
+  standing  : 40.5%  (n=1896)
+  walking   : 52.6%  (n=5760)
+  running   : 5.8%  (n=5760)
+              precision    recall  f1-score   support
+
+     jogging       0.00      0.00      0.00         0
+  lying_down       0.00      0.00      0.00         0
+     running       0.95      0.06      0.11      5760
+     sitting       0.00      0.00      0.00         0
+      stairs       0.00      0.00      0.00         0
+    standing       0.39      0.41      0.40      1896
+     walking       0.82      0.53      0.64      5760
+
+    accuracy                           0.31     13416
+   macro avg       0.31      0.14      0.16     13416
+weighted avg       0.81      0.31      0.38     13416
+
+
+[clean6 (no-DANN)] OVERALL accuracy across 24 subjects: 27.7% (n=13416)
+  standing  : 47.6%  (n=1896)
+  walking   : 41.0%  (n=5760)
+  running   : 8.0%  (n=5760)
+              precision    recall  f1-score   support
+
+     jogging       0.00      0.00      0.00         0
+  lying_down       0.00      0.00      0.00         0
+     running       0.78      0.08      0.14      5760
+     sitting       0.00      0.00      0.00         0
+      stairs       0.00      0.00      0.00         0
+    standing       0.35      0.48      0.41      1896
+     walking       0.79      0.41      0.54      5760
+
+    accuracy                           0.28     13416
+   macro avg       0.27      0.14      0.16     13416
+weighted avg       0.72      0.28      0.35     13416
+
+
+======================================================================
+SUMMARY
+======================================================================
+  checkpoint              accel.csv   gyro_acc_ppg
+  clean6 (DANN)              50.5%         30.8%
+  clean6 (no-DANN)           32.8%         27.7%

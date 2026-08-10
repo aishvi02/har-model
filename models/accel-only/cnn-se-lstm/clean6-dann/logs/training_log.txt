@@ -1,0 +1,73 @@
+Using device: cuda
+  GPU: NVIDIA GeForce RTX 3050 Laptop GPU
+Using device: cuda
+clean_dataset_6: 66,121 rows, labels=['jogging', 'lying_down', 'running', 'sitting', 'stairs', 'standing', 'walking'], datasets=['hhar', 'mhealth', 'pamap2', 'realworld', 'wisdm', 'wristppg']
+
+[train] loading + filtering ...
+  [train] bandpass+gravity: (48364, 150, 6)
+  65 subjects normalised individually
+  [train] final features: (48364, 150, 13)
+
+[val] loading + filtering ...
+  [val] bandpass+gravity: (9688, 150, 6)
+  14 subjects normalised individually
+  [val] final features: (9688, 150, 13)
+
+[test] loading + filtering ...
+  [test] bandpass+gravity: (8069, 150, 6)
+  14 subjects normalised individually
+  [test] final features: (8069, 150, 13)
+
+Balancing training set (target 8000/class, 4000 for lying_down/running)
+
+Final shapes: train=(48000, 150, 13) val=(9688, 150, 13) test=(8069, 150, 13)
+Channels: 13, domain-adversarial: True
+Trainable params: 254,097
+Epoch   1/60  train_loss=2.8514(cls=1.2578 | dom_loss=1.5937)  train_acc=0.6490  val_loss=1.2506  val_acc=0.6809  val_macroF1=0.6889
+Epoch   2/60  train_loss=2.5229(cls=1.0387 | dom_loss=1.4842)  train_acc=0.7669  val_loss=1.1957  val_acc=0.6688  val_macroF1=0.6421
+Epoch   3/60  train_loss=2.3920(cls=0.9510 | dom_loss=1.4411)  train_acc=0.8096  val_loss=1.2594  val_acc=0.6598  val_macroF1=0.6121
+Epoch   4/60  train_loss=2.3734(cls=0.9162 | dom_loss=1.4572)  train_acc=0.8267  val_loss=1.2683  val_acc=0.6203  val_macroF1=0.5923
+Epoch   5/60  train_loss=2.3859(cls=0.9027 | dom_loss=1.4832)  train_acc=0.8353  val_loss=1.2690  val_acc=0.6448  val_macroF1=0.5627
+Epoch   6/60  train_loss=2.4027(cls=0.8875 | dom_loss=1.5152)  train_acc=0.8461  val_loss=1.4120  val_acc=0.6222  val_macroF1=0.5928
+Epoch   7/60  train_loss=2.4266(cls=0.8833 | dom_loss=1.5432)  train_acc=0.8467  val_loss=1.2692  val_acc=0.6538  val_macroF1=0.5723
+Epoch   8/60  train_loss=2.4472(cls=0.8893 | dom_loss=1.5579)  train_acc=0.8461  val_loss=1.2569  val_acc=0.6427  val_macroF1=0.5987
+Epoch   9/60  train_loss=2.4962(cls=0.9011 | dom_loss=1.5951)  train_acc=0.8433  val_loss=1.2888  val_acc=0.6468  val_macroF1=0.5967
+Epoch  10/60  train_loss=2.5045(cls=0.8989 | dom_loss=1.6056)  train_acc=0.8486  val_loss=1.2757  val_acc=0.6668  val_macroF1=0.6363
+Epoch  11/60  train_loss=2.5553(cls=0.9085 | dom_loss=1.6468)  train_acc=0.8440  val_loss=1.2919  val_acc=0.6515  val_macroF1=0.6012
+Epoch  12/60  train_loss=2.4855(cls=0.8574 | dom_loss=1.6281)  train_acc=0.8681  val_loss=1.3400  val_acc=0.6410  val_macroF1=0.5707
+Epoch  13/60  train_loss=2.6428(cls=0.9013 | dom_loss=1.7414)  train_acc=0.8609  val_loss=1.2690  val_acc=0.6775  val_macroF1=0.5886
+Early stopping at epoch 13.
+
+Checkpoint saved -> D:\har project(RAEH)\cnn+se+lstm model\har_output_clean6_dann\har_model_clean6.pt
+
+============================================================
+Test-set evaluation
+============================================================
+Test accuracy : 0.7397
+Test macro-F1 : 0.7255
+              precision    recall  f1-score   support
+
+     sitting      0.762     0.751     0.757      1186
+    standing      0.872     0.814     0.842      1422
+     walking      0.813     0.707     0.756      1663
+     jogging      0.662     0.924     0.771      1030
+     running      0.847     0.397     0.541       821
+  lying_down      0.674     0.863     0.757       652
+      stairs      0.616     0.698     0.655      1295
+
+    accuracy                          0.740      8069
+   macro avg      0.749     0.736     0.725      8069
+weighted avg      0.757     0.740     0.735      8069
+
+Saved confusion matrix → D:\har project(RAEH)\cnn+se+lstm model\har_output_clean6_dann\confusion_matrix.png
+
+Biggest confusions (>5 % of true class misclassified as another):
+  running         → jogging         : 53.5%
+  walking         → stairs          : 26.6%
+  stairs          → walking         : 17.4%
+  sitting         → lying_down      : 14.2%
+  lying_down      → sitting         : 12.1%
+  standing        → sitting         : 9.1%
+  sitting         → standing        : 8.7%
+  standing        → lying_down      : 6.3%
+  jogging         → stairs          : 6.2%
