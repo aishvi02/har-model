@@ -1,0 +1,55 @@
+Log file: D:\har project(RAEH)\ssl model\finetune_log.txt
+Started: 2026-08-08T17:20:57
+Config: WINDOW_SEC=10 EPOCHS=35 PATIENCE=6 BATCH_SIZE=64 LR=0.001 args={'parquet': None, 'data_dir': 'harnet10_data', 'out': 'harnet10_finetuned.pt'}
+Loading precomputed windows from harnet10_data …
+  ✓ units check passed (median resting magnitude ≈1.004g)
+Loaded 19,527 windows of shape (3, 300)
+Split subject counts per dataset:
+  hhar         train= 5  val= 2  test= 2
+  mhealth      train= 6  val= 2  test= 2
+  pamap2       train= 5  val= 1  test= 2
+  realworld    train= 4  val= 1  test= 2
+  wisdm        train=34  val= 6  test=11
+  wristppg     train= 5  val= 1  test= 2
+Train: 11,618 | Val: 3,568 | Test: 4,341
+Loading harnet10 (pretrained feature extractor) …
+131 Weights loaded
+Feature extractor frozen – training classifier head only for first epochs
+Class weights: {'jogging': 1.214, 'lying_down': 2.069, 'running': 1.54, 'sitting': 0.801, 'stairs': 0.959, 'standing': 0.778, 'walking': 0.681}
+Epoch 01 | loss 1.4252 | train_acc 0.727 | val_macro_F1 0.701
+Epoch 02 | loss 0.6106 | train_acc 0.815 | val_macro_F1 0.682
+Epoch 03 | loss 0.4731 | train_acc 0.841 | val_macro_F1 0.728
+Epoch 04 | loss 0.4028 | train_acc 0.853 | val_macro_F1 0.706
+Epoch 05 | loss 0.3654 | train_acc 0.863 | val_macro_F1 0.690
+→ Unfroze entire network, lowered LR
+Epoch 06 | loss 0.4098 | train_acc 0.869 | val_macro_F1 0.769
+Epoch 07 | loss 0.1789 | train_acc 0.939 | val_macro_F1 0.701
+Epoch 08 | loss 0.1722 | train_acc 0.940 | val_macro_F1 0.787
+Epoch 09 | loss 0.1179 | train_acc 0.957 | val_macro_F1 0.818
+Epoch 10 | loss 0.0952 | train_acc 0.966 | val_macro_F1 0.775
+Epoch 11 | loss 0.0611 | train_acc 0.977 | val_macro_F1 0.760
+Epoch 12 | loss 0.0573 | train_acc 0.979 | val_macro_F1 0.795
+Epoch 13 | loss 0.0980 | train_acc 0.966 | val_macro_F1 0.691
+Epoch 14 | loss 0.1196 | train_acc 0.964 | val_macro_F1 0.736
+Epoch 15 | loss 0.0808 | train_acc 0.972 | val_macro_F1 0.812
+→ No val_macro_F1 improvement for 6 epochs, stopping early at epoch 15.
+
+══════════ Test results ══════════
+Macro F1: 0.8021
+              precision    recall  f1-score   support
+
+           0       0.95      1.00      0.98       458
+           1       0.67      0.88      0.76       354
+           2       0.56      0.87      0.68       322
+           3       0.78      0.73      0.75       688
+           4       0.87      0.82      0.84       900
+           5       0.83      0.74      0.78       707
+           6       0.89      0.77      0.82       912
+
+    accuracy                           0.81      4341
+   macro avg       0.79      0.83      0.80      4341
+weighted avg       0.82      0.81      0.81      4341
+
+
+Saved best model → harnet10_finetuned.pt
+Finished: 2026-08-08T17:26:10

@@ -7,7 +7,7 @@ it's the "how far can pure feature engineering get you" baseline.
 
 ```
 Input window ──▶ 3x [Conv1D + Squeeze-Excite] ──▶ 2-layer LSTM ──▶ FC head ──▶ softmax (7 classes)
-(2.5s @ 50Hz)                                      (unidirectional)
+                                                    (unidirectional)
 ```
 
 ## Two checkpoints, kept separately — there's no single "best"
@@ -20,35 +20,46 @@ checkpoints are included** instead of picking one:
 | **[`v6-baseline/`](v6-baseline)** | **87.0%** | **0.880** | 20.9% | **63.6%** |
 | **[`clean6-dann/`](clean6-dann)** | 74.0% | 0.7255 | **50.5%** | 30.8% |
 
-- **`v6-baseline`** has the highest held-out accuracy and by far the best
-  `gyro_acc_ppg` score of *any* checkpoint in this repo — but it collapses on
-  `accel_sample.csv` (20.9%, the single worst OOD score in the whole
-  project). It uses 14 hand-engineered input channels (bandpass accel +
-  gravity accel + magnitude + directional features + a domain-ID flag) and
-  heavy per-class balancing, trained on the earlier `dataset_6_50hz_proper.parquet`
-  pool (93 subjects, not subject-stratified across sources).
-- **`clean6-dann`** trades held-out accuracy for a much more even spread
-  across both OOD sets (domain-adversarial training on the later, more
-  carefully subject-stratified `clean_dataset_6` pool, 13 channels — no
-  domain-ID flag, since a real new device can't supply one).
-
 Which one you want depends on whether your deployment target looks more like
 the training mix (favor `v6-baseline`) or is a genuinely new,
 unseen recording setup (favor `clean6-dann`, which is what the rest of
 this repo's cross-model comparison uses to represent this architecture).
+
+## `v6-baseline`'s dataset vs. `clean6`'s dataset
+
+These two checkpoints are trained on **two different datasets that are not
+the same size, split, or feature set** — not just two runs of the same
+data. The `clean_dataset_6` pool is itself built *from* `v6-baseline`'s
+dataset, as a cleanup pass on top of it:
+
+| | `v6-baseline` — `dataset_6_50hz_proper.parquet` | `clean6-dann` — `clean_dataset_6` (`dataset_6_clean_windowed.parquet`) |
+|---|---|---|
+| Relationship | The original, raw-continuous-stream source | Built **from** the file at left: re-windowed + cleaned + re-split |
+| Window | 2.5s / **125 samples** @ 50Hz, windowed on the fly from the continuous per-subject stream | 3.0s / **150 samples** @ 50Hz, pre-cut windows (50% overlap), never spanning a subject/activity/source boundary |
+| Data-quality fixes | Unit/label/wrist-column corrections (upstream) | + drops saturation/corrupt sensor spikes and dead/zero-variance windows on top of the above |
+| Orientation handling | Raw x/y/z only | + adds gravity-aligned, orientation-invariant channels (vertical-along-gravity, horizontal-plane magnitude), since raw axes aren't comparable across devices/straps |
+| Train/val/test split | `GroupShuffleSplit` on subject_id, 70/15/15 — **not** stratified by source dataset (a split could end up thin on one of the 6 sources) | Subject-level split done **per source dataset**, so every split has all 6 sources represented |
+| Subjects | 93 total | 93 total (65/14/14) — same subject pool, different split assignment |
+| Input channels | 14 — adds a 6-way domain-ID flag (which of the 6 known sources this window came from) | 13 — **no domain flag**, since a genuinely new/unseen device can't supply an oracle answer to "which of my 6 training sources are you" |
+| Windows (train/val/test) | 54,412 / 14,859 / 11,008 (train rebalanced to 8,000/class) | 48,364 / 9,688 / 8,069 (train rebalanced to 8,000/class) |
+
+**The DANN vs. no-DANN choice is a separate axis from this** — both
+`clean6-dann` and the (not-included) `clean6-no-DANN` checkpoint train on
+the *exact same* `clean_dataset_6` data and split; the only difference
+between them is whether a domain-adversarial loss is added during training
+(see [Specs](#specs) below). `v6-baseline` is the only checkpoint here on a
+genuinely different dataset.
 
 ## Specs
 
 | | v6-baseline | clean6-dann |
 |---|---|---|
 | Trainable params | 249,867 | 254,097 |
-| Input channels | 14 (adds a 6-way domain-ID flag) | 13 (no domain flag) |
-| Training data | `dataset_6_50hz_proper.parquet`, 93 subjects, GroupShuffleSplit 70/15/15 (not stratified by source) | `clean_dataset_6`, 65/14/14 subject split, stratified across all 6 sources in every split |
-| Windows | 54,412 / 14,859 / 11,008 (train rebalanced to 8,000/class) | 48,364 / 9,688 / 8,069 (train rebalanced to 8,000/class) |
-| Loss / optimizer | CrossEntropy (class-weighted, label smoothing 0.1) / Adam lr=1e-3, ReduceLROnPlateau | same |
+| Loss / optimizer | CrossEntropy (class-weighted, label smoothing 0.1) / Adam lr=1e-3, ReduceLROnPlateau | same, plus a gradient-reversal 6-way domain-classification loss on the pooled LSTM feature |
 | Epochs | 18/80 cap, early-stopped | 13/60 cap, early-stopped |
 
-Shared: 2.5s window (125 samples) @ 50Hz.
+See the dataset comparison above for window length, channels, and split —
+they differ between the two checkpoints and aren't restated here.
 
 ## Contents
 

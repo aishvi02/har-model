@@ -13,7 +13,7 @@ needed to load it.
 models/
 ├── accel-only/            models trained on accelerometer channels only
 │   ├── cnn-se-lstm/        from-scratch CNN + Squeeze-Excite + LSTM
-│   ├── ssl-harnet/         OxWearables HARNet5, self-supervised pretraining
+│   ├── ssl-harnet/         OxWearables HARNet5/10, self-supervised pretraining
 │   └── biopm/              ICML 2026 movement-element Transformer
 └── accel-gyro/             models trained on accelerometer + gyroscope
     └── crosshar/            self-trained BERT-style Transformer
@@ -31,14 +31,15 @@ ready-to-run "how to load this checkpoint" snippet.
 |---|---|---|---|---|
 | [CNN+SE+LSTM](models/accel-only/cnn-se-lstm) — clean6 DANN | accel | 74.0% | 50.5% | 30.8% |
 | [CNN+SE+LSTM](models/accel-only/cnn-se-lstm) — **v6-baseline*** | accel | **87.0%** | 20.9% | **63.6%** |
-| [SSL HARNet5](models/accel-only/ssl-harnet) — unweighted | accel | 78% | 54.0% | 53.3% |
-| [BioPM](models/accel-only/biopm) — clean6 DANN | accel | 72.6% | **61.8%** | 42.4% |
+| [SSL HARNet5](models/accel-only/ssl-harnet) — unweighted | accel | 78% | **54.0%** | **53.3%** |
+| [SSL HARNet10](models/accel-only/ssl-harnet) — class-weighted | accel | 81% | 31.0% | 51.8% |
+| [BioPM](models/accel-only/biopm) — clean6 DANN | accel | 72.6% | 61.8% | 42.4% |
 | [CrossHAR](models/accel-gyro/crosshar) — clean6 no-DANN | accel+gyro | 70.3% | 24.2% | 43.7% |
 
 **87.0% held-out and 63.6% on `gyro_acc_ppg` are the best scores anywhere in
 this project** — better than every other model/checkpoint above. That row
 is also the odd one out in two ways: **it's trained on a different dataset**
-than the other four rows (`dataset_6_50hz_proper.parquet`, 93 subjects, not
+than every other row (`dataset_6_50hz_proper.parquet`, 93 subjects, not
 subject-stratified — vs. everything else here, which shares one
 `clean_dataset_6` pool with a subject-stratified split), and it collapses on
 `accel_sample.csv` (20.9%, the single worst OOD score in the project). It's
@@ -46,8 +47,14 @@ included for the numbers, not as an apples-to-apples entry — see
 [How "best" was picked](#how-best-was-picked) below and that model's own
 README before comparing it directly to the other rows.
 
-The other four rows share one `clean_dataset_6` training pool and are
-tested on the same two OOD sets — see [`datasets/README.md`](datasets)
+**SSL HARNet10** is a second, larger checkpoint of the same architecture
+(10s window vs. HARNet5's 5s, 44x the CNN baseline's params) — it has the
+best held-out score of any HARNet variant, but is weaker on both OOD sets
+than HARNet5-unweighted, so HARNet5 is what represents this architecture in
+the "how best was picked" comparison below.
+
+Every row except `v6-baseline` shares one `clean_dataset_6` training pool
+and is tested on the same two OOD sets — see [`datasets/README.md`](datasets)
 for what's in that pool and why it's not redistributed here.
 
 ## How "best" was picked
